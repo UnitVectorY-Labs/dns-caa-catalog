@@ -1,12 +1,19 @@
 {
   "domain": "paytm.com",
   "records": [
-    "0 issue \"digicert.com\""
+    "0 issue \"digicert.com\"",
+    "0 issuewild \"amazon.com\"",
+    "0 issuewild \"amazonaws.com\"",
+    "0 issuewild \"awstrust.com\""
   ],
   "issue": [
     "digicert.com"
   ],
-  "issuewild": [],
+  "issuewild": [
+    "amazon.com",
+    "amazonaws.com",
+    "awstrust.com"
+  ],
   "iodef": [],
   "issuemail": [],
   "contactemail": [],
