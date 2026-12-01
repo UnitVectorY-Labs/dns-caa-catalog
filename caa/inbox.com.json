@@ -1,0 +1,17 @@
+{
+  "domain": "inbox.com",
+  "records": [
+    "128 iodef \"mailto:caa.iodef@inbox.com\"",
+    "128 issue \"letsencrypt.org\""
+  ],
+  "issue": [
+    "letsencrypt.org"
+  ],
+  "issuewild": [],
+  "iodef": [
+    "mailto:caa.iodef@inbox.com"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}
