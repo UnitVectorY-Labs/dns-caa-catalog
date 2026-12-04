@@ -1,8 +1,12 @@
 {
   "domain": "gidm.ru",
-  "records": [],
+  "records": [
+    "0 issuewild \"letsencrypt.org\""
+  ],
   "issue": [],
-  "issuewild": [],
+  "issuewild": [
+    "letsencrypt.org"
+  ],
   "iodef": [],
   "issuemail": [],
   "contactemail": [],

@@ -6,6 +6,7 @@
     "0 issue \"amazontrust.com\"",
     "0 issue \"awstrust.com\"",
     "0 issue \"digicert.com\"",
+    "0 issue \"pki.goog; cansignhttpexchanges=yes\"",
     "128 issue \"letsencrypt.org\""
   ],
   "issue": [
@@ -14,7 +15,8 @@
     "amazontrust.com",
     "awstrust.com",
     "digicert.com",
-    "letsencrypt.org"
+    "letsencrypt.org",
+    "pki.goog; cansignhttpexchanges=yes"
   ],
   "issuewild": [],
   "iodef": [],
