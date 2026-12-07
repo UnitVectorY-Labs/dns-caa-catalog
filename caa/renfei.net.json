@@ -2,13 +2,11 @@
   "domain": "renfei.net",
   "records": [
     "0 iodef \"mailto:i@renfei.net\"",
-    "0 issuewild \"certum.eu\"",
     "0 issuewild \"letsencrypt.org\"",
     "0 issuewild \"pki.goog; cansignhttpexchanges=yes\""
   ],
   "issue": [],
   "issuewild": [
-    "certum.eu",
     "letsencrypt.org",
     "pki.goog; cansignhttpexchanges=yes"
   ],
