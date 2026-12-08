@@ -1,0 +1,29 @@
+{
+  "domain": "rtbf.be",
+  "records": [
+    "0 issue \"awstrust.com\"",
+    "0 issue \"digicert.com\"",
+    "0 issue \"globalsign.com\"",
+    "0 issue \"harica.gr\"",
+    "0 issue \"letsencrypt.org\"",
+    "0 issue \"sectigo.com\"",
+    "0 issuewild \"harica.gr\"",
+    "0 issuewild \"letsencrypt.org\""
+  ],
+  "issue": [
+    "awstrust.com",
+    "digicert.com",
+    "globalsign.com",
+    "harica.gr",
+    "letsencrypt.org",
+    "sectigo.com"
+  ],
+  "issuewild": [
+    "harica.gr",
+    "letsencrypt.org"
+  ],
+  "iodef": [],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

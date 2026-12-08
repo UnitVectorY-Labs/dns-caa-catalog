@@ -1,0 +1,25 @@
+{
+  "domain": "ccomptes.fr",
+  "records": [
+    "0 issue \"certigna.fr\"",
+    "0 issue \"digicert.com\"",
+    "0 issue \"digicert.eu\"",
+    "0 issue \"letsencrypt.org\"",
+    "0 issuewild \"digicert.com\"",
+    "0 issuewild \"digicert.eu\""
+  ],
+  "issue": [
+    "certigna.fr",
+    "digicert.com",
+    "digicert.eu",
+    "letsencrypt.org"
+  ],
+  "issuewild": [
+    "digicert.com",
+    "digicert.eu"
+  ],
+  "iodef": [],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

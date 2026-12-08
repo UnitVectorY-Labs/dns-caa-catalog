@@ -11,8 +11,7 @@
     "0 issue \"letsencrypt.org;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/2793566756\"",
     "0 issue \"pki.goog\"",
     "0 issue \"sectigo.com\"",
-    "0 issue \"ssl.com\"",
-    "0 issue \"twca.com.tw\""
+    "0 issue \"ssl.com\""
   ],
   "issue": [
     "amazon.com",
@@ -24,8 +23,7 @@
     "letsencrypt.org;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/2793566756",
     "pki.goog",
     "sectigo.com",
-    "ssl.com",
-    "twca.com.tw"
+    "ssl.com"
   ],
   "issuewild": [],
   "iodef": [

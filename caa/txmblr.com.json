@@ -1,0 +1,17 @@
+{
+  "domain": "txmblr.com",
+  "records": [
+    "0 iodef \"mailto:content-delivery+caa@tumblr.com\"",
+    "0 issue \"letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/36334489\""
+  ],
+  "issue": [
+    "letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/36334489"
+  ],
+  "issuewild": [],
+  "iodef": [
+    "mailto:content-delivery+caa@tumblr.com"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

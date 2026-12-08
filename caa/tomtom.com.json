@@ -1,9 +1,33 @@
 {
   "domain": "tomtom.com",
-  "records": [],
-  "issue": [],
-  "issuewild": [],
-  "iodef": [],
+  "records": [
+    "0 iodef \"mailto:security@tomtom.com\"",
+    "0 issue \"amazon.com\"",
+    "0 issue \"digicert.com\"",
+    "0 issue \"identrust.com\"",
+    "0 issue \"letsencrypt.org\"",
+    "0 issue \"pki.goog\"",
+    "0 issuewild \"amazon.com\"",
+    "0 issuewild \"digicert.com\"",
+    "0 issuewild \"identrust.com\"",
+    "0 issuewild \"letsencrypt.org\""
+  ],
+  "issue": [
+    "amazon.com",
+    "digicert.com",
+    "identrust.com",
+    "letsencrypt.org",
+    "pki.goog"
+  ],
+  "issuewild": [
+    "amazon.com",
+    "digicert.com",
+    "identrust.com",
+    "letsencrypt.org"
+  ],
+  "iodef": [
+    "mailto:security@tomtom.com"
+  ],
   "issuemail": [],
   "contactemail": [],
   "contactphone": []

@@ -1,0 +1,19 @@
+{
+  "domain": "digibib.net",
+  "records": [
+    "0 iodef \"mailto:pki@hbz-nrw.de\"",
+    "0 issue \"harica.gr\"",
+    "0 issue \"sectigo.com\""
+  ],
+  "issue": [
+    "harica.gr",
+    "sectigo.com"
+  ],
+  "issuewild": [],
+  "iodef": [
+    "mailto:pki@hbz-nrw.de"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

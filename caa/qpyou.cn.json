@@ -2,11 +2,13 @@
   "domain": "qpyou.cn",
   "records": [
     "0 issue \"amazon.com\"",
-    "0 issue \"geotrust.com\""
+    "0 issue \"geotrust.com\"",
+    "0 issue \"letsencrypt.org\""
   ],
   "issue": [
     "amazon.com",
-    "geotrust.com"
+    "geotrust.com",
+    "letsencrypt.org"
   ],
   "issuewild": [],
   "iodef": [],

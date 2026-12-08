@@ -1,0 +1,14 @@
+{
+  "domain": "host-dl.com",
+  "records": [
+    "0 issue \";\""
+  ],
+  "issue": [
+    ";"
+  ],
+  "issuewild": [],
+  "iodef": [],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}
