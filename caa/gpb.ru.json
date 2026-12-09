@@ -6,6 +6,7 @@
     "0 issue \"globalsign.com\"",
     "0 issue \"harica.gr\"",
     "0 issue \"letsencrypt.org\"",
+    "0 issue \"navercloudtrust.com\"",
     "0 issue \"trustasia.com\"",
     "0 issuewild \"globalsign.com\"",
     "0 issuewild \"harica.gr\"",
@@ -16,6 +17,7 @@
     "globalsign.com",
     "harica.gr",
     "letsencrypt.org",
+    "navercloudtrust.com",
     "trustasia.com"
   ],
   "issuewild": [
