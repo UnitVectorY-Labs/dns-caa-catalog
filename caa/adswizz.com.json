@@ -4,14 +4,18 @@
     "0 iodef \"mailto:devops+caareports@adswizz.com\"",
     "0 issue \"amazon.com\"",
     "0 issue \"letsencrypt.org\"",
-    "0 issuewild \"amazon.com\""
+    "0 issue \"sectigo.com\"",
+    "0 issuewild \"amazon.com\"",
+    "0 issuewild \"sectigo.com\""
   ],
   "issue": [
     "amazon.com",
-    "letsencrypt.org"
+    "letsencrypt.org",
+    "sectigo.com"
   ],
   "issuewild": [
-    "amazon.com"
+    "amazon.com",
+    "sectigo.com"
   ],
   "iodef": [
     "mailto:devops+caareports@adswizz.com"
