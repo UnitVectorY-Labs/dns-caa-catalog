@@ -3,11 +3,13 @@
   "records": [
     "0 issue \"amazon.com\"",
     "0 issue \"comodoca.com\"",
+    "0 issue \"pki.goog\"",
     "0 issue \"ssl.com\""
   ],
   "issue": [
     "amazon.com",
     "comodoca.com",
+    "pki.goog",
     "ssl.com"
   ],
   "issuewild": [],
