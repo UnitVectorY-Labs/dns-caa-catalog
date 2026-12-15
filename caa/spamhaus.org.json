@@ -1,10 +1,22 @@
 {
   "domain": "spamhaus.org",
-  "records": [],
-  "issue": [],
+  "records": [
+    "0 issue \"letsencrypt.org\"",
+    "0 issue \"pki.goog\"",
+    "0 issue \"sectigo.com\"",
+    "0 issuemail \";\"",
+    "0 issuevmc \";\""
+  ],
+  "issue": [
+    "letsencrypt.org",
+    "pki.goog",
+    "sectigo.com"
+  ],
   "issuewild": [],
   "iodef": [],
-  "issuemail": [],
+  "issuemail": [
+    ";"
+  ],
   "contactemail": [],
   "contactphone": []
 }

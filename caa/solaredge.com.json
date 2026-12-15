@@ -3,14 +3,18 @@
   "records": [
     "0 issue \"amazon.com\"",
     "0 issue \"digicert.com\"",
-    "0 issuewild \"digicert.com\""
+    "0 issue \"pki.goog\"",
+    "0 issuewild \"digicert.com\"",
+    "0 issuewild \"pki.goog\""
   ],
   "issue": [
     "amazon.com",
-    "digicert.com"
+    "digicert.com",
+    "pki.goog"
   ],
   "issuewild": [
-    "digicert.com"
+    "digicert.com",
+    "pki.goog"
   ],
   "iodef": [],
   "issuemail": [],

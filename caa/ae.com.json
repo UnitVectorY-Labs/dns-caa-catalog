@@ -9,7 +9,9 @@
     "0 issue \"letsencrypt.org\"",
     "0 issue \"pki.goog\"",
     "0 issue \"sectigo.com\"",
-    "0 issuewild \" ssl.com\""
+    "0 issuewild \" ssl.com\"",
+    "0 issuewild \"letsencrypt.org\"",
+    "0 issuewild \"pki.goog\""
   ],
   "issue": [
     " ssl.com",
@@ -21,7 +23,9 @@
     "sectigo.com"
   ],
   "issuewild": [
-    " ssl.com"
+    " ssl.com",
+    "letsencrypt.org",
+    "pki.goog"
   ],
   "iodef": [
     "mailto:url@ae.com"
