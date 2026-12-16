@@ -1,10 +1,12 @@
 {
   "domain": "unicef.org",
   "records": [
+    "0 issue \"amazontrust.com\"",
     "0 issue \"digicert.com\"",
     "0 issuewild \"digicert.com\""
   ],
   "issue": [
+    "amazontrust.com",
     "digicert.com"
   ],
   "issuewild": [
