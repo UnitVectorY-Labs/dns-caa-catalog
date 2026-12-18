@@ -7,6 +7,7 @@
     "0 issue \"letsencrypt.org\"",
     "0 issue \"pki.goog; cansignhttpexchanges=yes\"",
     "0 issue \"sectigo.com\"",
+    "0 issuemail \"digicert.com\"",
     "0 issuemail \"sectigo.com\"",
     "0 issuewild \"digicert.com\"",
     "0 issuewild \"entrust.net\"",
@@ -28,6 +29,7 @@
     "mailto:ukparl_caa_alerts@outlook.com"
   ],
   "issuemail": [
+    "digicert.com",
     "sectigo.com"
   ],
   "contactemail": [],
