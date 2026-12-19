@@ -1,6 +1,7 @@
 {
   "domain": "claude.ai",
   "records": [
+    "0 iodef \"mailto:caa-violations@anthropic.com\"",
     "0 issue \"comodoca.com\"",
     "0 issue \"digicert.com; cansignhttpexchanges=yes\"",
     "0 issue \"letsencrypt.org\"",
@@ -26,7 +27,9 @@
     "pki.goog; cansignhttpexchanges=yes",
     "ssl.com"
   ],
-  "iodef": [],
+  "iodef": [
+    "mailto:caa-violations@anthropic.com"
+  ],
   "issuemail": [],
   "contactemail": [],
   "contactphone": []
