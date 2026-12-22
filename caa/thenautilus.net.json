@@ -1,0 +1,17 @@
+{
+  "domain": "thenautilus.net",
+  "records": [
+    "0 iodef \"mailto:dakkar@thenautilus.net\"",
+    "0 issue \"letsencrypt.org\""
+  ],
+  "issue": [
+    "letsencrypt.org"
+  ],
+  "issuewild": [],
+  "iodef": [
+    "mailto:dakkar@thenautilus.net"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

@@ -1,0 +1,26 @@
+{
+  "domain": "edhrec.com",
+  "records": [
+    "0 issue \";\"",
+    "0 issue \"amazon.com\"",
+    "0 issue \"amazonaws.com\"",
+    "0 issue \"amazontrust.com\"",
+    "0 issue \"awstrust.com\"",
+    "0 issue \"edhrec.com\"",
+    "0 issue \"letsencrypt.org\""
+  ],
+  "issue": [
+    ";",
+    "amazon.com",
+    "amazonaws.com",
+    "amazontrust.com",
+    "awstrust.com",
+    "edhrec.com",
+    "letsencrypt.org"
+  ],
+  "issuewild": [],
+  "iodef": [],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

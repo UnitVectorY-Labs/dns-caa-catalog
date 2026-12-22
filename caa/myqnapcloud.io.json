@@ -3,18 +3,12 @@
   "records": [
     "0 issue \"amazon.com\"",
     "0 issue \"letsencrypt.org\"",
-    "0 issue \"sectigo.com\"",
-    "0 issue \"trust-provider.com\"",
-    "0 issue \"twca.com.tw\"",
-    "0 issue \"usertrust.com\""
+    "0 issue \"twca.com.tw\""
   ],
   "issue": [
     "amazon.com",
     "letsencrypt.org",
-    "sectigo.com",
-    "trust-provider.com",
-    "twca.com.tw",
-    "usertrust.com"
+    "twca.com.tw"
   ],
   "issuewild": [],
   "iodef": [],

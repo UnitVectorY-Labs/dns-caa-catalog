@@ -1,0 +1,22 @@
+{
+  "domain": "circl.lu",
+  "records": [
+    "0 iodef \"mailto:info@circl.lu\"",
+    "0 issue \"digicert.com\"",
+    "0 issue \"letsencrypt.org\"",
+    "0 issuewild \"digicert.com\""
+  ],
+  "issue": [
+    "digicert.com",
+    "letsencrypt.org"
+  ],
+  "issuewild": [
+    "digicert.com"
+  ],
+  "iodef": [
+    "mailto:info@circl.lu"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}

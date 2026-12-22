@@ -1,0 +1,14 @@
+{
+  "domain": "exe.xyz",
+  "records": [
+    "0 issue \"letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/2596604356; validationmethods=dns-01\""
+  ],
+  "issue": [
+    "letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/2596604356; validationmethods=dns-01"
+  ],
+  "issuewild": [],
+  "iodef": [],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}
