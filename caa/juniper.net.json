@@ -4,17 +4,22 @@
     "128 issue \"ZScaler.com\"",
     "128 issue \"amazon.com\"",
     "128 issue \"digicert.com\"",
+    "128 issue \"globalsign.com\"",
     "128 issue \"letsencrypt.org\"",
-    "128 issue \"sectigo.com\""
+    "128 issue \"sectigo.com\"",
+    "128 issuewild \"globalsign.com\""
   ],
   "issue": [
     "ZScaler.com",
     "amazon.com",
     "digicert.com",
+    "globalsign.com",
     "letsencrypt.org",
     "sectigo.com"
   ],
-  "issuewild": [],
+  "issuewild": [
+    "globalsign.com"
+  ],
   "iodef": [],
   "issuemail": [],
   "contactemail": [],
