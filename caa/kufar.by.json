@@ -1,0 +1,24 @@
+{
+  "domain": "kufar.by",
+  "records": [
+    "0 iodef \"mailto:security@kufar.by\"",
+    "0 issue \"globalsign.com\"",
+    "0 issue \"letsencrypt.org\"",
+    "0 issuewild \"globalsign.com\"",
+    "0 issuewild \"letsencrypt.org\""
+  ],
+  "issue": [
+    "globalsign.com",
+    "letsencrypt.org"
+  ],
+  "issuewild": [
+    "globalsign.com",
+    "letsencrypt.org"
+  ],
+  "iodef": [
+    "mailto:security@kufar.by"
+  ],
+  "issuemail": [],
+  "contactemail": [],
+  "contactphone": []
+}
